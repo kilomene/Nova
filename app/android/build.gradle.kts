@@ -19,20 +19,6 @@ subprojects {
     project.evaluationDependsOn(":app")
 }
 
-// Force compileSdk 36 for all Android plugins (file_picker requires android-36).
-subprojects {
-    pluginManager.withPlugin("com.android.library") {
-        extensions.configure<com.android.build.gradle.LibraryExtension> {
-            compileSdk = 36
-        }
-    }
-    pluginManager.withPlugin("com.android.application") {
-        extensions.configure<com.android.build.gradle.AppExtension> {
-            compileSdk = 36
-        }
-    }
-}
-
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
