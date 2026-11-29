@@ -32,12 +32,6 @@ subprojects {
 
 subprojects {
     afterEvaluate {
-        extensions.findByName("android")?.let { ext ->
-            (ext as? com.android.build.api.dsl.CommonExtension<*, *, *, *, *, *>)?.compileOptions {
-                sourceCompatibility = JavaVersion.VERSION_17
-                targetCompatibility = JavaVersion.VERSION_17
-            }
-        }
         tasks.withType<JavaCompile>().configureEach {
             sourceCompatibility = JavaVersion.VERSION_17.toString()
             targetCompatibility = JavaVersion.VERSION_17.toString()
