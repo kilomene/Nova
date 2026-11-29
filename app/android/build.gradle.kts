@@ -22,3 +22,10 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
+
+subprojects {
+    plugins.withId("com.android.library") {
+        dependencies.add("implementation", "androidx.concurrent:concurrent-futures:1.2.0")
+        dependencies.add("implementation", "org.jspecify:jspecify:1.0.0")
+    }
+}
