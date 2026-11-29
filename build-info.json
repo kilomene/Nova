@@ -1,0 +1,11 @@
+{
+  "app": "Nova",
+  "packageName": "com.nova.app",
+  "versionCode": 2001,
+  "versionName": "0.1.0",
+  "buildType": "release",
+  "sha256": "d47d0181fad37c9f2177df84c8c0c0b5f0bf16bee4e5672c71ab441b3131f013",
+  "sizeBytes": 58592520,
+  "sourceCommit": "51c5cce141a400a41e435ae337103d3dedbff61a",
+  "builtAt": "2026-11-29T13:59:00Z"
+}
