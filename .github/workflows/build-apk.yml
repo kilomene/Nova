@@ -28,13 +28,13 @@ jobs:
         working-directory: app
         run: flutter analyze --no-fatal-infos --no-fatal-warnings
 
-      - name: Build debug APK
+      - name: Build release APK
         working-directory: app
-        run: flutter build apk --debug --split-per-abi
+        run: flutter build apk --release --split-per-abi
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: nova-debug-apk
+          name: nova-release-apk
           path: app/build/app/outputs/flutter-apk/*.apk
           retention-days: 30
